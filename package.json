@@ -3,11 +3,22 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "index": "tsx --env-file=.env src/indexer.ts",
+    "search": "tsx --env-file=.env src/search.ts"
   },
   "keywords": [],
   "author": "hrdtbs",
   "license": "",
-  "packageManager": "pnpm@10.7.1"
+  "packageManager": "pnpm@10.7.1",
+  "dependencies": {
+    "@google/genai": "^1.16.0",
+    "meilisearch": "^0.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
 }
